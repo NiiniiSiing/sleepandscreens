@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Routines | Sleep & Screens</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="routines-page">
+
+  <div class="orb-container">
+    <div id="orb1" class="orb"></div>
+    <div id="orb2" class="orb"></div>
+    <div id="orb3" class="orb"></div>
+  </div>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="darkmode.svg" class="logo logo-light">
+        <img src="lightmode.svg" class="logo logo-dark">
+        <span class="brand-text">Sleep & Screens</span>
+      </div>
+
+      <div class="nav-right">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="stimulation.html">Start the Experience</a>
+
+        <div class="toggle-icon" onclick="toggleTheme()">
+          <svg id="sunIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>
+          <svg id="moonIcon" viewBox="0 0 24 24" style="display:none">
+            <circle cx="12" cy="12" r="6"/>
+            <circle cx="15" cy="10" r="6" fill="var(--nav-bg)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="page-shell">
+
+  
+<section class="content-section">
+  <div class="center-wrap">
+
+    <h1 class="exp-title">Routines</h1>
+    <p class="exp-subtitle">
+      Routines are not rules or productivity hacks. They are signals.
+      Each routine below offers a different way to help the nervous system recognize that the day is ending.
+      Choose what feels closest to your current state.
+    </p>
+
+    <div class="routine-grid">
+
+      <!-- Routine 1 -->
+      <a href="routine-low-stimulation.html" class="routine-card">
+        <div class="img-placeholder"></div>
+        <h2>Low Stimulation</h2>
+        <p>
+          For evenings that already feel calm but need a gentle closing ritual
+          to support rest.
+        </p>
+      </a>
+
+      <!-- Routine 2 -->
+      <a href="routine-slow-down.html" class="routine-card">
+        <div class="img-placeholder"></div>
+        <h2>Slow Down</h2>
+        <p>
+          For nights where the body is tired but the mind is still processing
+          the day.
+        </p>
+      </a>
+
+      <!-- Routine 3 -->
+      <a href="routine-soft-reset.html" class="routine-card">
+        <div class="img-placeholder"></div>
+        <h2>Soft Reset</h2>
+        <p>
+          For moments when stimulation is high and you need a gradual sensory
+          release.
+        </p>
+      </a>
+
+      <!-- Routine 4 -->
+      <a href="routine-closure.html" class="routine-card">
+        <div class="img-placeholder"></div>
+        <h2>Closure</h2>
+        <p>
+          For nights that feel emotionally heavy and require intentional
+          grounding before sleep.
+        </p>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+      <div class="center-cta">
+        <a href="index.html" class="action-button">
+          Return home
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+  <footer class="footer">
+    <p>Sleep & Screens — Interactive Web, 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

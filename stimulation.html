@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stimulation | Sleep & Screens</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="orb-container">
+    <div id="orb1" class="orb"></div>
+    <div id="orb2" class="orb"></div>
+    <div id="orb3" class="orb"></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="darkmode.svg" class="logo logo-light" alt="Sleep & Screens logo">
+        <img src="lightmode.svg" class="logo logo-dark" alt="Sleep & Screens logo">
+        <span class="brand-text">Sleep & Screens</span>
+      </div>
+
+      <div class="nav-right">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="stimulation.html">Start the Experience</a>
+
+        <div class="toggle-icon" onclick="toggleTheme()">
+          <svg id="sunIcon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" />
+          </svg>
+          <svg id="moonIcon" viewBox="0 0 24 24" style="display:none">
+            <circle cx="12" cy="12" r="6" />
+            <circle cx="15" cy="10" r="6" fill="var(--nav-bg)" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE -->
+  <main class="page-shell stimulation-shell">
+
+    <!-- HEADER -->
+    <section class="interactive-section">
+      <h1 class="interactive-title">Stimulation</h1>
+      <p class="interactive-subtitle">
+        A short check-in on what keeps your nervous system active at night.
+      </p>
+
+      <div class="interactive-body">
+        <p>
+          Sleep begins before we ever close our eyes. It starts when the body
+          slowly shifts from alertness toward rest. Screens often interrupt that
+          transition by layering multiple kinds of stimulation at once.
+        </p>
+
+        <ul class="interactive-list">
+          <li><strong>Light</strong> - blue and white light signal wakefulness</li>
+          <li><strong>Motion</strong> - scrolling and autoplay keep attention engaged</li>
+          <li><strong>Sound</strong> - notifications and media interrupt calm</li>
+          <li><strong>Information</strong> - constant input keeps the brain processing</li>
+          <li><strong>Emotional cues</strong> - messages and content trigger response</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SURVEY INTRO -->
+    <section class="interactive-section survey-intro">
+      <div>
+        <h2>Check in with yourself</h2>
+        <div class="survey-arrow">↓</div>
+      </div>
+
+      <div>
+        <p class="interactive-subtitle">
+          Answer these four questions based on how your evenings usually feel.
+          There are no right or wrong answers.
+        </p>
+      </div>
+    </section>
+
+    <!-- SURVEY BLOCK -->
+    <section class="interactive-section">
+      <div class="survey-block">
+
+        <form onsubmit="event.preventDefault(); calculateStimulation();">
+
+          <p class="section-body"><strong>1. How do you usually use your phone at night?</strong></p>
+          <label><input type="radio" name="q1" value="high"> Constant scrolling or watching</label>
+          <label><input type="radio" name="q1" value="medium"> Short checks here and there</label>
+          <label><input type="radio" name="q1" value="low"> Barely at all</label>
+
+          <p class="section-body"><strong>2. How does your body feel when you stop using screens?</strong></p>
+          <label><input type="radio" name="q2" value="high"> Restless and alert</label>
+          <label><input type="radio" name="q2" value="medium"> Tired but wired</label>
+          <label><input type="radio" name="q2" value="low"> Calm and sleepy</label>
+
+          <p class="section-body"><strong>3. How late do you usually stop looking at a screen?</strong></p>
+          <label><input type="radio" name="q3" value="high"> Right before sleep</label>
+          <label><input type="radio" name="q3" value="medium"> 20-40 minutes before bed</label>
+          <label><input type="radio" name="q3" value="low"> An hour or more before bed</label>
+
+          <p class="section-body"><strong>4. How does your mind feel when you lie down?</strong></p>
+          <label><input type="radio" name="q4" value="high"> Racing or overstimulated</label>
+          <label><input type="radio" name="q4" value="medium"> Thinking, but slowing down</label>
+          <label><input type="radio" name="q4" value="low"> Calm and ready to rest</label>
+
+          <button type="button" class="survey-button" onclick="calculateStimulation()">
+            View result
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section class="interactive-section">
+      <div class="survey-block" id="resultBlock" style="display:none;">
+        <h2 id="resultTitle"></h2>
+        <p id="resultText" class="section-body"></p>
+
+        <a href="disruptors.html" class="survey-button">
+          Continue to disruptors
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Sleep & Screens — Created by Niharika Singh | Interactive Web, 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soft Reset | Sleep & Screens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+ <!-- ORB BACKGROUND -->
+  <div class="orb-container">
+    <div id="orb1" class="orb"></div>
+    <div id="orb2" class="orb"></div>
+    <div id="orb3" class="orb"></div>
+  </div>
+  
+<nav>
+  <div class="nav-inner">
+    <div class="nav-left">
+      <img src="darkmode.svg" class="logo logo-light" alt="Sleep & Screens logo">
+      <img src="lightmode.svg" class="logo logo-dark" alt="Sleep & Screens logo">
+      <span class="brand-text">Sleep & Screens</span>
+    </div>
+
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="stimulation.html">Start the Experience</a>
+
+      <div class="toggle-icon" onclick="toggleTheme()">
+        <svg id="sunIcon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="5" />
+        </svg>
+
+        <svg id="moonIcon" viewBox="0 0 24 24" style="display:none">
+          <circle cx="12" cy="12" r="6" />
+          <circle cx="15" cy="10" r="6" fill="var(--nav-bg)" />
+        </svg>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<main class="page-shell">
+
+<section class="fullscreen-section">
+  <div class="section-inner narrow">
+
+    <h1 class="section-title">Soft Reset</h1>
+
+    <p class="section-body">
+      This routine is designed for nights when stimulation feels high and your
+      body remains alert even though you are tired. The goal is not immediate sleep,
+      but a gentle reduction of sensory input.
+    </p>
+
+    <div class="section-block">
+      <p class="section-body">• Lower screen brightness and reduce visual contrast</p>
+      <p class="section-body">• Replace fast content with slower, predictable media</p>
+      <p class="section-body">• Introduce stillness by sitting or lying down without scrolling</p>
+      <p class="section-body">• Allow the body to transition before expecting rest</p>
+    </div>
+
+    <a href="routines.html" class="action-button">
+      Return to routines
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Sleep & Screens — Created by Niharika Singh | Interactive Web, 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

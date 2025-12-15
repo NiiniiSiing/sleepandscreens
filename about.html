@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Sleep & Screens</title>
+
+  <!-- Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  
+  <div class="orb-container">
+    <div id="orb1" class="orb"></div>
+    <div id="orb2" class="orb"></div>
+    <div id="orb3" class="orb"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="darkmode.svg" class="logo logo-light" alt="Sleep & Screens logo">
+        <img src="lightmode.svg" class="logo logo-dark" alt="Sleep & Screens logo">
+        <span class="brand-text">Sleep & Screens</span>
+      </div>
+
+<div class="nav-right">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="stimulation.html">Start the Experience</a>
+
+  <div class="toggle-icon" onclick="toggleTheme()">
+    <svg id="sunIcon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="5" />
+    </svg>
+
+    <svg id="moonIcon" viewBox="0 0 24 24" style="display:none">
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="15" cy="10" r="6" fill="var(--nav-bg)" />
+    </svg>
+  </div>
+</div>
+
+  </nav>
+
+  <!-- Content -->
+  <main class="page-shell">
+
+    <!-- Intro -->
+    <section class="fullscreen-section">
+  <div class="about-split animate-on-scroll">
+
+    <div class="about-left">
+      <h1 class="about-title">Why Sleep and Screens?</h1>
+    </div>
+
+    <div class="about-right">
+      <p class="section-body">
+        Sleep is often imagined as something that begins the moment our eyes close. In reality, it starts much earlier. It is shaped by light, attention, and the small habits we repeat every night, often without noticing them.
+      </p>
+
+      <p class="section-body">
+        Screens have become a quiet presence in these moments. Phones, laptops, and tablets extend the day beyond its natural rhythm, keeping attention engaged even as the body signals fatigue.
+      </p>
+
+      <p class="section-body">
+        Sleep and Screens emerged from observing this tension not as an extreme problem, but as a lived experience shared by many.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Info Blocks-->
+<section class="content-section">
+  <div class="content-inner">
+
+    <div class="section-block">
+      <h2 class="section-title">Attention and Digital Design</h2>
+      <p class="section-body">
+        Digital platforms are designed to hold attention. Subtle cues such as light,
+        motion, and suggestion encourage continued engagement, even during moments
+        meant for rest. While effective, these systems often work against the body’s
+        natural signals, sustaining alertness when calm is needed most.
+      </p>
+    </div>
+
+    <div class="section-block">
+      <h2 class="section-title">A Lived Experience</h2>
+      <p class="section-body">
+        Rather than focusing on metrics or optimisation, this project centres lived
+        experience. It reflects the feeling of being tired yet unable to disengage,
+        of knowing rest is needed while remaining mentally stimulated.
+      </p>
+    </div>
+
+    <div class="section-block">
+      <h2 class="section-title">Slowing the Pace</h2>
+      <p class="section-body">
+        By presenting information gradually and without urgency, the project mirrors
+        the rhythm it explores. It encourages users to slow down, notice patterns,
+        and reflect on how digital habits shape their evenings.
+      </p>
+    </div>
+
+    <div class="section-block">
+  <h2 class="section-title">Why This Matters Now</h2>
+  <p class="section-body">
+    Screens are no longer occasional tools but constant companions. As work, social
+    life, and rest collapse into the same glowing rectangles, the boundary between
+    day and night becomes increasingly fragile. Understanding this shift is not
+    about rejecting technology, but about recognising how deeply it shapes our
+    rhythms, attention, and sense of rest.
+  </p>
+</div>
+
+  </div>
+</section>
+
+
+    <!-- Closing-->
+    <section class="fullscreen-section hero-section">
+      <div class="hero-grid">
+
+        <div class="hero-left">
+          <h2 class="hero-title">
+            What This Project Hopes to Offer
+          </h2>
+        </div>
+
+        <div class="hero-right">
+          <p class="hero-subtitle">
+            Sleep and Screens is not intended to instruct or prescribe behaviour. Instead, it offers a moment of pause. By making familiar habits visible and allowing space for reflection, the project invites users to consider how their nights unfold.
+          </p>
+
+          <p class="hero-subtitle">
+            Through a calm, text focused experience, the project reframes sleep not as a problem to solve, but as a relationship to understand. It encourages awareness rather than judgement, allowing patterns to reveal themselves slowly and naturally.
+          </p>
+    <a href="stimulation.html" class="text-link action-button">
+  Start the experience →
+</a>
+
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Sleep & Screens — Created by Niharika Singh | Interactive Web, 2025</p>
+  </footer>
+
+  
+  <script src="script.js"></script>
+
+</body>
+</html>

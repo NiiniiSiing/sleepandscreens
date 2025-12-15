@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sleep & Screens | Home</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ORB BACKGROUND -->
+  <div class="orb-container">
+    <div id="orb1" class="orb"></div>
+    <div id="orb2" class="orb"></div>
+    <div id="orb3" class="orb"></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-left">
+        <img src="darkmode.svg" class="logo logo-light" alt="Sleep & Screens logo">
+        <img src="lightmode.svg" class="logo logo-dark" alt="Sleep & Screens logo">
+        <span class="brand-text">Sleep & Screens</span>
+      </div>
+
+<div class="nav-right">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="stimulation.html">Start the Experience</a>
+
+  <div class="toggle-icon" onclick="toggleTheme()">
+    <svg id="sunIcon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="5" />
+    </svg>
+
+    <svg id="moonIcon" viewBox="0 0 24 24" style="display:none">
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="15" cy="10" r="6" fill="var(--nav-bg)" />
+    </svg>
+  </div>
+</div>
+
+  </nav>
+
+  <main class="page-shell">
+
+    <!-- OPENING SCREEN -->
+    <section class="fullscreen-section opening-screen">
+      <div class="opening-inner">
+        <h1 class="opening-title">Sleep & Screens</h1>
+
+        <p class="opening-subtitle">
+          How our nights are shaped by what we see, scroll, and ignore.
+        </p>
+
+
+        <div class="scroll-indicator">↓</div>
+      </div>
+    </section>
+
+    <!-- INTRO HERO -->
+<section class="hero-section">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <h1 class="hero-title">
+        How Do Our Screens Shape Our Sleep
+        <span class="hero-arrow">→</span>
+      </h1>
+    </div>
+
+    <div class="hero-right">
+      <p class="hero-subtitle">
+        Sleep does not begin the moment our eyes close. It starts much earlier,
+        shaped by light, attention, and the habits we repeat each night without
+        noticing.
+      </p>
+
+      <p class="hero-subtitle">
+        Phones, laptops, and endless streams of content stretch the day beyond
+        its natural limits. Even when the body feels tired, the mind remains
+        alert, suspended between stimulation and rest.
+      </p>
+
+      <p class="hero-subtitle">
+        This project explores that fragile space before sleep, inviting
+        reflection rather than instruction, and allowing patterns to reveal
+        themselves slowly.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ZIGZAG SECTION 1 -->
+    <section class="content-section">
+      <div class="zigzag left">
+        <div class="text-block">
+          <h2 class="section-title">A Night That Feels Too Awake</h2>
+          <p class="section-body">
+            Many evenings follow a familiar pattern. You intend to wind down,
+            but one more scroll becomes ten minutes, then twenty. The mind stays
+            active while the body grows tired.
+          </p>
+        </div>
+
+        <div class="image-block">
+          <div class="img-placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZIGZAG SECTION 2 -->
+    <section class="content-section">
+      <div class="zigzag right">
+        <div class="image-block">
+          <div class="img-placeholder"></div>
+        </div>
+
+        <div class="text-block">
+          <h2 class="section-title">What This Project Uncovers</h2>
+          <p class="section-body">
+            This website traces how everyday digital habits reshape nightly rest.
+            Subtle cognitive shifts are made visible through pacing, space, and tone.
+          </p>
+
+            <a href="about.html" class="text-link action-button">
+  Why this project exists →
+</a>
+
+          </a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ZIGZAG SECTION 3 -->
+<section class="content-section">
+  <div class="zigzag left">
+
+    <div class="text-block">
+      <h2 class="section-title">Digital Glow, Tired Minds</h2>
+      <p class="section-body">
+        Devices are designed to keep us watching and tapping. That design slowly
+        reshapes the brain’s sense of when the day should end.
+      </p>
+    </div>
+
+    <div class="image-block">
+      <div class="img-placeholder"></div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- ZIGZAG SECTION 4 -->
+    <section class="content-section">
+      <div class="zigzag right">
+        <div class="image-block">
+          <div class="img-placeholder"></div>
+        </div>
+
+        <div class="text-block">
+          <h2 class="section-title">Three Movements, One Night</h2>
+          <p class="section-body">
+            The site unfolds in three parts. Stimulation, disruption, and routine.
+            Each section mirrors a phase of the night rather than prescribing rules.
+          </p>
+         <a href="stimulation.html" class="text-link action-button">
+  Start the experience →
+</a>
+
+</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Sleep & Screens — Created by Niharika Singh | Interactive Web, 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
